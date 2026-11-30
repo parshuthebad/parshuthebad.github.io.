@@ -1,2 +1,1 @@
 # parshuthebad.github.io.
-
